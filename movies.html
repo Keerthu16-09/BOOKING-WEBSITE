@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SLATICKETS | Now Showing</title>
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body data-page="movies">
+    <header>
+      <nav class="nav">
+        <a href="index.html" class="logo">SLA<span>TICKETS</span></a>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="movies.html" class="active">Now Showing</a>
+          <a href="booking.html">Book Seats</a>
+        </div>
+        <a class="cta-btn" href="booking.html">Reserve Seats</a>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <span class="tag">Catalogue</span>
+        <h1>Hollywood drops, in real time.</h1>
+        <p>Tap into curated cards, ratings, and live seat heat maps across our premium partner cinemas.</p>
+        <div class="filter-bar">
+          <input type="search" id="movie-search" placeholder="Search a title..." />
+          <select>
+            <option>Any format</option>
+            <option>IMAX</option>
+            <option>Dolby</option>
+            <option>4DX</option>
+          </select>
+          <select>
+            <option>All genres</option>
+            <option>Action</option>
+            <option>Drama</option>
+            <option>Sci-Fi</option>
+            <option>Thriller</option>
+          </select>
+        </div>
+        <div class="movie-list" data-movies-list></div>
+      </section>
+
+      <section class="cta-banner">
+        <h2>Need private bookings or studio tie-ins?</h2>
+        <p>Our concierge team crafts bespoke screenings, brand activations, and ticket drops with zero hassle.</p>
+        <a class="cta-btn" href="booking.html">Talk to us</a>
+      </section>
+    </main>
+
+    <footer>
+      © <span id="year"></span> SLATICKETS · Film is better with friends.
+    </footer>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+    <script src="assets/app.js" defer></script>
+  </body>
+</html>
+
